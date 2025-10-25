@@ -1,12 +1,12 @@
 [tool.poetry]
-name = "my_agent"
+name = "today-schedule-agent"
 version = "0.1.0"
-description = "Example LangGraph project for deployment to LangGraph Cloud"
+description = "AI-powered daily schedule assistant with conversational interface"
 authors = [
-    "langchain-ai"
+    "jaylnne"
 ]
 packages = [
-    { include = "my_agent" },
+    { include = "agent" },
 ]
 
 [tool.poetry.dependencies]
